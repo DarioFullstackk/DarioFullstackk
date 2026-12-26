@@ -1,6 +1,6 @@
 - 👋 Olá, sou @DarioFullstackk
 - 👀 Estou interessado em trabalhar como desenvolvedor,
-- 🌱 Atualmente estou aprendendo linguagem de programação para fullstack
+- 🌱 Atualmente crio sites e sistemas atraves do claude code
 - 💞️ Procuro colaborar na criação de sites
 - 📫 Como entrar em contato comigo instagram @dario.ricco ou email: dario.ricco@icloud.com
 - ⚡ Curiosidade: Praticante de Jiu-Jitsu
